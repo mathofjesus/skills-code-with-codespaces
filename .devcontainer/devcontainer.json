@@ -6,7 +6,7 @@
             "installTools": true,
             "version": "3.10"
         }
-    }
+    },
     "customizations": {
         "vscode": {
             "extensions": [
@@ -14,6 +14,6 @@
                 "ms-python.debugpy"
             ]
         }
-    }
+    },
     "postCreateCommand": ".devcontainer/postCreate.sh"
 }
